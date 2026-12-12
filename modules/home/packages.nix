@@ -10,7 +10,7 @@
     {
       home.packages = with pkgs; [
         # keep-sorted start
-        awscli
+        awscli2
         bat
         betterleaks
         chafa
