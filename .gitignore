@@ -1,3 +1,12 @@
 # Nix
 /result
 /result-*
+
+# OmniWM generated files and legacy settings
+/config/omniwm/settings.toml
+/config/omniwm/settings.toml.pre-*
+/config/omniwm/omniwm-config.d.luau
+/config/omniwm/shell/omniwm.d.luau
+/config/omniwm/shell/default/
+/config/omniwm/**/.backups/
+/config/omniwm/**/.install-*
