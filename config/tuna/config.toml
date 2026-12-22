@@ -3,13 +3,38 @@ searchPriorities = []
 sortOrders = []
 
     [[catalogs.globalScopes]]
-    catalogIdentifier = 'tuna.commands'
+    catalogIdentifier = 'camera-preview.commands'
 
         [catalogs.globalScopes.scope]
         kind = 'none'
 
     [[catalogs.globalScopes]]
-    catalogIdentifier = 'tuna.effects'
+    catalogIdentifier = 'obsidian'
+
+        [catalogs.globalScopes.scope]
+        itemIDs = [ '/Users/masato.tsunematsu/Library/Mobile Documents/iCloud~md~obsidian/Documents/Notes' ]
+        kind = 'only'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'obsidian.notes'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'safari.favorites'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'safari.reading-list'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'safari.utilities'
 
         [catalogs.globalScopes.scope]
         kind = 'none'
