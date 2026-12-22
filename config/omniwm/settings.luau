@@ -177,14 +177,14 @@ local settings: OmniWMSettings = {
         raiseOnMouseFocus = false,
     },
     gaps = {
-        fullscreenUsesOuterGaps = false,
+        fullscreenUsesOuterGaps = true,
         outer = {
             bottom = 0,
             left = 0,
             right = 0,
             top = 0,
         },
-        size = 16,
+        size = 8,
     },
     general = {
         animationSpeed = 1,
@@ -201,11 +201,11 @@ local settings: OmniWMSettings = {
         showSecureInputExplanation = true,
         slideWorkspaceSwitches = true,
         systemHyperTrigger = "None",
-        tileSettingsWindow = false,
+        tileSettingsWindow = true,
         updateChecksEnabled = true,
         workspaceAutoBackAndForth = false,
         workspaceSlideDirection = "swipe",
-        workspaceSwitchWrapAround = false,
+        workspaceSwitchWrapAround = true,
     },
     gestures = {
         dwindleGroupDragAcrossDisplays = "group",
@@ -464,31 +464,31 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspaceSlot.9",
         },
         {
-            binding = "Control+Option+Tab",
+            binding = "Unassigned",
             id = "workspaceBackAndForth",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Right Bracket",
             id = "switchWorkspace.next",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Left Bracket",
             id = "switchWorkspace.previous",
         },
         {
-            binding = "Option+Left Arrow",
+            binding = "Option+H",
             id = "focus.left",
         },
         {
-            binding = "Option+Down Arrow",
+            binding = "Option+J",
             id = "focus.down",
         },
         {
-            binding = "Option+Up Arrow",
+            binding = "Option+K",
             id = "focus.up",
         },
         {
-            binding = "Option+Right Arrow",
+            binding = "Option+L",
             id = "focus.right",
         },
         {
@@ -544,19 +544,19 @@ local settings: OmniWMSettings = {
             id = "centerVisibleColumns",
         },
         {
-            binding = "Control+Option+Shift+Up Arrow",
+            binding = "Unassigned",
             id = "moveWindowToWorkspaceUp",
         },
         {
-            binding = "Control+Option+Shift+Down Arrow",
+            binding = "Unassigned",
             id = "moveWindowToWorkspaceDown",
         },
         {
-            binding = "Control+Option+Shift+Page Up",
+            binding = "Unassigned",
             id = "moveColumnToWorkspaceUp",
         },
         {
-            binding = "Control+Option+Shift+Page Down",
+            binding = "Unassigned",
             id = "moveColumnToWorkspaceDown",
         },
         {
@@ -596,19 +596,19 @@ local settings: OmniWMSettings = {
             id = "moveColumnToWorkspace.8",
         },
         {
-            binding = "Option+Shift+Left Arrow",
+            binding = "Option+Shift+H",
             id = "move.left",
         },
         {
-            binding = "Option+Shift+Down Arrow",
+            binding = "Option+Shift+J",
             id = "move.down",
         },
         {
-            binding = "Option+Shift+Up Arrow",
+            binding = "Option+Shift+K",
             id = "move.up",
         },
         {
-            binding = "Option+Shift+Right Arrow",
+            binding = "Option+Shift+L",
             id = "move.right",
         },
         {
@@ -716,47 +716,47 @@ local settings: OmniWMSettings = {
             id = "toggleColumnTabbed",
         },
         {
-            binding = "Option+Home",
+            binding = "Unassigned",
             id = "focusColumnFirst",
         },
         {
-            binding = "Option+End",
+            binding = "Unassigned",
             id = "focusColumnLast",
         },
         {
-            binding = "Control+Option+1",
+            binding = "Unassigned",
             id = "focusColumn.0",
         },
         {
-            binding = "Control+Option+2",
+            binding = "Unassigned",
             id = "focusColumn.1",
         },
         {
-            binding = "Control+Option+3",
+            binding = "Unassigned",
             id = "focusColumn.2",
         },
         {
-            binding = "Control+Option+4",
+            binding = "Unassigned",
             id = "focusColumn.3",
         },
         {
-            binding = "Control+Option+5",
+            binding = "Unassigned",
             id = "focusColumn.4",
         },
         {
-            binding = "Control+Option+6",
+            binding = "Unassigned",
             id = "focusColumn.5",
         },
         {
-            binding = "Control+Option+7",
+            binding = "Unassigned",
             id = "focusColumn.6",
         },
         {
-            binding = "Control+Option+8",
+            binding = "Unassigned",
             id = "focusColumn.7",
         },
         {
-            binding = "Control+Option+9",
+            binding = "Unassigned",
             id = "focusColumn.8",
         },
         {
@@ -1240,7 +1240,7 @@ local settings: OmniWMSettings = {
             id = "toggleQuakeTerminal",
         },
         {
-            binding = "Option+Shift+L",
+            binding = "Control+Option+Return",
             id = "toggleWorkspaceLayout",
         },
         {
@@ -1262,7 +1262,7 @@ local settings: OmniWMSettings = {
         entries = {},
         shell = "system",
         shellExecutable = "",
-        terminal = "terminal",
+        terminal = "ghostty",
     },
     monitorBarOverrides = {},
     monitorBorderOverrides = {},
@@ -1278,14 +1278,14 @@ local settings: OmniWMSettings = {
     },
     niri = {
         allowOverscroll = false,
-        alwaysCenterSingleColumn = true,
+        alwaysCenterSingleColumn = false,
         centerFocusedColumn = "onOverflow",
         containerPrimarySpanPresets = {
             0.3333333333333333,
             0.5,
             0.6666666666666666,
         },
-        defaultContainerPrimarySpan = 0.5,
+        defaultContainerPrimarySpan = 0.75,
         edgeGaps = true,
         edgePeekPercent = 0,
         fitToVisibleContainerCount = false,
@@ -1301,7 +1301,7 @@ local settings: OmniWMSettings = {
         showSharedEdgePreviews = false,
         shrinkToFit = false,
         singleWindowFit = "fill",
-        visibleContainerCount = 2,
+        visibleContainerCount = 1,
     },
     overview = {
         backdrop = {
@@ -1334,14 +1334,14 @@ local settings: OmniWMSettings = {
                 red = 0.3,
             },
         },
-        zoom = 1,
+        zoom = 0.75,
     },
     quakeTerminal = {
         animationDuration = 0.2,
         autoHide = false,
         backgroundBlurRadius = 0,
         backgroundEffect = "standardBlur",
-        enabled = false,
+        enabled = true,
         heightPercent = 50,
         monitorMode = "focusedWindow",
         opacity = 1,
@@ -1385,9 +1385,9 @@ local settings: OmniWMSettings = {
         showMenuItems = true,
     },
     windowSwitcher = {
-        commandTab = "activeWorkspace",
-        enabled = false,
-        optionTab = "allWorkspaces",
+        commandTab = "allWorkspaces",
+        enabled = true,
+        optionTab = "activeWorkspace",
         order = "omniLayout",
         scope = "allWorkspaces",
         showFooter = true,
@@ -1431,7 +1431,7 @@ local settings: OmniWMSettings = {
     workspaces = {
         {
             id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0",
-            layoutType = "default",
+            layoutType = "niri",
             monitorAssignment = {
                 type = "main",
             },
@@ -1439,7 +1439,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
-            layoutType = "default",
+            layoutType = "niri",
             monitorAssignment = {
                 type = "main",
             },
