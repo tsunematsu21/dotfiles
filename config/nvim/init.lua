@@ -209,6 +209,7 @@ require("mason-lspconfig").setup({
     "vue_ls",
     "lua_ls",
     "ts_ls",
+    "tsc",
     "yamlls",
     "taplo",
     "nil_ls",
@@ -260,6 +261,9 @@ vim.api.nvim__complete_set = function(...)
   end
   return result
 end
+
+vim.keymap.set("i", "<C-l>", "<C-x><C-o>", { noremap = true, silent = true })
+vim.keymap.set("i", "jk", "<Esc>", { noremap = true, silent = true })
 
 -- IME select
 vim.pack.add({ "https://github.com/keaising/im-select.nvim" })
