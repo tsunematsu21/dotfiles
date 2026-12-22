@@ -22,28 +22,34 @@ scrollback_limit_bytes = 10000000
 
 [keys]
 prefix = "ctrl+b"
-focus_pane_left = "alt+h"
-focus_pane_down = "alt+j"
-focus_pane_up = "alt+k"
-focus_pane_right = "alt+l"
-next_tab = "alt+tab"
-previous_tab = "alt+shift+tab"
-zoom = "alt+z"
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+next_tab = "ctrl+alt+]"
+previous_tab = "ctrl+alt+["
+zoom = "ctrl+alt+z"
 
 [[keys.command]]
-key = "alt+g"
+key = "ctrl+alt+g"
 type = "pane"
 command = "lazygit"
 description = "run lazygit"
 
 [[keys.command]]
-key = "alt+shift+g"
+key = "ctrl+alt+d"
 type = "pane"
 command = "gh dash"
 description = "run gh-dash"
 
 [[keys.command]]
-key = "alt+d"
+key = "ctrl+alt+h"
 type = "pane"
 command = "hunk diff --watch"
 description = "review diff with hunk"
+
+[[keys.command]]
+key = "ctrl+alt+,"
+type = "pane"
+command = "dotfiles edit"
+description = "edit ~/dotfiles"
