@@ -142,15 +142,17 @@ local settings: OmniWMSettings = {
         maxTotalBytes = 67108864,
     },
     commandPalette = {
-        disabledModes = {},
+        disabledModes = {
+            "clipboard",
+            "files",
+        },
         openExpanded = false,
         searchedModes = {
             "windows",
             "applications",
-            "commands",
             "files",
         },
-        unifiedSearch = false,
+        unifiedSearch = true,
     },
     dwindle = {
         defaultSplitRatio = 1,
@@ -197,13 +199,13 @@ local settings: OmniWMSettings = {
         preventSleepEnabled = false,
         restoreReopenedAppWindows = false,
         showSecureInputExplanation = true,
-        slideWorkspaceSwitches = false,
+        slideWorkspaceSwitches = true,
         systemHyperTrigger = "None",
         tileSettingsWindow = false,
         updateChecksEnabled = true,
         workspaceAutoBackAndForth = false,
         workspaceSlideDirection = "swipe",
-        workspaceSwitchWrapAround = true,
+        workspaceSwitchWrapAround = false,
     },
     gestures = {
         dwindleGroupDragAcrossDisplays = "group",
@@ -1271,7 +1273,7 @@ local settings: OmniWMSettings = {
     mouseWarp = {
         constrainToArrangement = false,
         crossingAlignment = "proportional",
-        enabled = true,
+        enabled = false,
         margin = 1,
     },
     niri = {
@@ -1371,8 +1373,8 @@ local settings: OmniWMSettings = {
         showAppNames = false,
         showIcon = true,
         showLayout = false,
-        showStateBadges = true,
-        showWorkspaceName = false,
+        showStateBadges = false,
+        showWorkspaceName = true,
         useWorkspaceId = false,
     },
     statusMenu = {
@@ -1429,7 +1431,7 @@ local settings: OmniWMSettings = {
     workspaces = {
         {
             id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
@@ -1437,15 +1439,15 @@ local settings: OmniWMSettings = {
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
             name = "2",
         },
         {
-            id = "BEB842B5-E894-4791-9FD1-397C3CDD3538",
-            layoutType = "niri",
+            id = "15229BBF-082C-4743-97D8-0125FCC56765",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
@@ -1453,7 +1455,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
@@ -1461,7 +1463,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "8B8C45D6-CE9E-41D9-BD50-BE4989D5E3DE",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
@@ -1470,7 +1472,7 @@ local settings: OmniWMSettings = {
         {
             displayName = "❤️",
             id = "5953F2BF-A378-4266-91B2-287174C4FA4D",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "secondary",
             },
@@ -1479,7 +1481,7 @@ local settings: OmniWMSettings = {
         {
             displayName = "🚀",
             id = "A7D5E104-6985-4516-8ED5-07F144F2A33D",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "secondary",
             },
@@ -1487,7 +1489,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "0E18F6B0-345A-4078-8B21-33641F07A861",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
@@ -1495,7 +1497,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "8D4D711C-2B2F-4FEC-86BF-FA952037738A",
-            layoutType = "niri",
+            layoutType = "default",
             monitorAssignment = {
                 type = "main",
             },
