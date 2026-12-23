@@ -145,12 +145,14 @@ local settings: OmniWMSettings = {
         disabledModes = {
             "clipboard",
             "files",
+            "applications",
         },
         openExpanded = false,
         searchedModes = {
             "windows",
             "applications",
             "files",
+            "commands",
         },
         unifiedSearch = true,
     },
@@ -532,7 +534,7 @@ local settings: OmniWMSettings = {
             id = "alignColumn.left",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Return",
             id = "alignColumn.center",
         },
         {
@@ -680,7 +682,7 @@ local settings: OmniWMSettings = {
             id = "moveWindowToMonitor.down",
         },
         {
-            binding = "Option+Return",
+            binding = "Control+Option+Return",
             id = "toggleFullscreen",
         },
         {
@@ -1240,7 +1242,7 @@ local settings: OmniWMSettings = {
             id = "toggleQuakeTerminal",
         },
         {
-            binding = "Control+Option+Return",
+            binding = "Unassigned",
             id = "toggleWorkspaceLayout",
         },
         {
