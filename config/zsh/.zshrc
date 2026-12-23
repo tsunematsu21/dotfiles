@@ -120,6 +120,11 @@ function ghq-fzf() {
 zle -N ghq-fzf
 bindkey '^g' ghq-fzf
 
+# Edit the command line in $VISUAL or $EDITOR, then return without executing it.
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^X^E' edit-command-line
+
 function hw() {
   local cwd label workspaces workspace_id
 
