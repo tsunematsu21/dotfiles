@@ -22,10 +22,10 @@ scrollback_limit_bytes = 10000000
 
 [keys]
 prefix = "ctrl+b"
-focus_pane_left = "prefix+h"
-focus_pane_down = "prefix+j"
-focus_pane_up = "prefix+k"
-focus_pane_right = "prefix+l"
+focus_pane_left = "ctrl+alt+h"
+focus_pane_down = "ctrl+alt+j"
+focus_pane_up = "ctrl+alt+k"
+focus_pane_right = "ctrl+alt+l"
 next_tab = "ctrl+alt+]"
 previous_tab = "ctrl+alt+["
 zoom = "ctrl+alt+z"
@@ -38,12 +38,6 @@ description = "run lazygit"
 
 [[keys.command]]
 key = "ctrl+alt+d"
-type = "pane"
-command = "gh dash"
-description = "run gh-dash"
-
-[[keys.command]]
-key = "ctrl+alt+h"
 type = "pane"
 command = "hunk diff --watch"
 description = "review diff with hunk"
