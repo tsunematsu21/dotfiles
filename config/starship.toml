@@ -6,6 +6,7 @@ $git_branch\
 $git_state\
 $git_status\
 $sudo\
+${custom.aws_sso}\
 $fill\
 $cmd_duration\
 $line_break\
@@ -47,3 +48,10 @@ style = 'bold blue'
 symbol = ' '
 format = 'with [sudo power! $symbol]($style)'
 disabled = false
+
+[custom.aws_sso]
+when = '''
+jq -es 'any(.[]; has("accessToken") and (try ((.expiresAt | sub("UTC$"; "Z") | fromdateiso8601) > now) catch false))' "$HOME"/.aws/sso/cache/*.json >/dev/null 2>&1
+'''
+format = 'logged in [AWS SSO](yellow)'
+shell = ['sh']

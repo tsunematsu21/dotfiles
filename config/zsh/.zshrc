@@ -61,8 +61,13 @@ _comp_options+=(globdots)
 
 # Tools
 eval "$(mise activate zsh --shims)"
-eval "$(fzf --zsh)"
+
+# Fzf
 export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
+export FZF_CTRL_T_COMMAND='fd --type f --hidden --exclude .git'
+export FZF_CTRL_T_OPTS="--preview 'bat --color=always --line-range :100 -- {}'"
+eval "$(fzf --zsh)"
+
 eval "$(zoxide init zsh --cmd cd)"
 
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#555555,underline"
@@ -117,14 +122,6 @@ function ghq-fzf() {
   zle -R -c
 }
 
-zle -N ghq-fzf
-bindkey '^g' ghq-fzf
-
-# Edit the command line in $VISUAL or $EDITOR, then return without executing it.
-autoload -Uz edit-command-line
-zle -N edit-command-line
-bindkey '^X^E' edit-command-line
-
 function hw() {
   local cwd label workspaces workspace_id
 
@@ -154,6 +151,22 @@ function hw() {
 
   [[ "${HERDR_ENV:-}" == 1 ]] || command herdr
 }
+
+# Key bindings
+zle -N ghq-fzf
+bindkey '^g' ghq-fzf
+
+# Edit the command line in $VISUAL or $EDITOR, then return without executing it.
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^X^E' edit-command-line
+
+# Search history by the prefix before the cursor, preserving multiline navigation.
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+bindkey '^[[A' up-line-or-beginning-search
+bindkey '^[[B' down-line-or-beginning-search
 
 # Prompt
 eval "$(starship init zsh)"
