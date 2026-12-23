@@ -127,6 +127,7 @@ vim.diagnostic.config({
   severity_sort = true,
   float = { border = "rounded", source = "if_many" },
   underline = { severity = { min = vim.diagnostic.severity.WARN } },
+  virtual_lines = { current_line = true },
 })
 
 -- General keymaps
@@ -294,7 +295,7 @@ fzf.setup({
 vim.keymap.set({ "n", "v" }, "<leader>f?", function() fzf.builtin() end, { desc = "FzfLua builtins" })
 vim.keymap.set("n", "<leader><leader>", function() fzf.global() end, { desc = "Find Globals" })
 vim.keymap.set("n", "<leader>fb", function() fzf.buffers() end, { desc = "Open buffers" })
-vim.keymap.set("n", "<leader>ff", function() fzf.buffers() end, { desc = "Files" })
+vim.keymap.set("n", "<leader>ff", function() fzf.files() end, { desc = "Files" })
 vim.keymap.set("n", "<leader>fh", function() fzf.oldfiles() end, { desc = "Opened files history" })
 vim.keymap.set("n", "<leader>fl", function() fzf.blines() end, { desc = "Current buffer lines" })
 vim.keymap.set("n", "<leader>fL", function() fzf.lines() end, { desc = "Open buffers lines" })
@@ -302,12 +303,12 @@ vim.keymap.set("n", "<leader>fq", function() fzf.quickfix() end, { desc = "Quick
 vim.keymap.set("n", "<leader>fc", function() fzf.loclist() end, { desc = "Location list" })
 vim.keymap.set("n", "<leader>fg", function() fzf.lgrep_curbuf() end, { desc = "Live Grep (buffer)" })
 vim.keymap.set("n", "<leader>fG", function() fzf.live_grep() end, { desc = "Live Grep (workspace)" })
-
+vim.keymap.set("n", "<leader>fs", function() fzf.git_status() end, { desc = "Git Status" })
 vim.keymap.set("n", "<leader>la", function() fzf.lsp_code_actions() end, { desc = "Code Actions" })
 vim.keymap.set("n", "<leader>lr", function() fzf.lsp_references() end, { desc = "Goto References" })
 vim.keymap.set("n", "<leader>ld", function() fzf.lsp_definitions() end, { desc = "Goto Definitions" })
-vim.keymap.set("n", "<leader>lg", function() fzf.diagnostics_document()
-end, { desc = "Diagnostics (buffer)" }) vim.keymap.set("n", "<leader>lG", function() fzf.diagnostics_workspace() end, { desc = "Diagnostics (workspace)" })
+vim.keymap.set("n", "<leader>lg", function() fzf.diagnostics_document() end, { desc = "Diagnostics (buffer)" })
+vim.keymap.set("n", "<leader>lG", function() fzf.diagnostics_workspace() end, { desc = "Diagnostics (workspace)" })
 -- stylua: ignore end
 
 -- Git signs
