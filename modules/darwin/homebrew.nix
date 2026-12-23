@@ -31,6 +31,7 @@
         "font-hackgen-nerd"
         "ghostty"
         "google-chrome"
+        "linear"
         "notion"
         "obsidian"
         "slack"
