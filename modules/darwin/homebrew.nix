@@ -19,12 +19,10 @@
         cleanup = "none";
         upgrade = false;
       };
-      taps = [ "BarutSRB/tap" ];
       brews = [ "leaf-md" ];
       casks = [
         # keep-sorted start
         "affinity"
-        "barutsrb/tap/omniwm"
         "chatgpt"
         "codexbar"
         "discord"
@@ -34,6 +32,7 @@
         "linear"
         "notion"
         "obsidian"
+        "omniwm"
         "slack"
         "tuna"
         "visual-studio-code"
