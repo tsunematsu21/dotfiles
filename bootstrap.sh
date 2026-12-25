@@ -47,7 +47,7 @@ fi
 cd "$HOME/dotfiles"
 
 available_hosts="$(
-  /nix/var/nix/profiles/default/bin/nix eval --raw \
+  /nix/var/nix/profiles/default/bin/nix eval --raw --no-update-lock-file \
     "$HOME/dotfiles#darwinConfigurations" \
     --apply 'attrs: builtins.concatStringsSep " " (builtins.attrNames attrs)'
 )"
@@ -61,8 +61,10 @@ case " $available_hosts " in
     ;;
 esac
 
-sudo /nix/var/nix/profiles/default/bin/nix run 'nix-darwin/master#darwin-rebuild' -- \
-  switch --flake "$HOME/dotfiles#$host_name"
+# Use the same locked nix-darwin for the bootstrap CLI and the system configuration.
+sudo /nix/var/nix/profiles/default/bin/nix run --no-update-lock-file \
+  "$HOME/dotfiles#darwinConfigurations.$host_name.config.system.build.darwin-rebuild" -- \
+  switch --no-update-lock-file --flake "$HOME/dotfiles#$host_name"
 
 echo "Installation complete. Refresh the shell with:"
 echo "  exec -l \"\$SHELL\""
