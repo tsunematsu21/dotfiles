@@ -1,4 +1,10 @@
+# Personal global defaults; pin exact versions in each project's mise.toml.
 [tools]
 node = "latest"
 pnpm = "latest"
-zig = "master"
+
+[settings]
+# Wait 7 days when selecting new releases to reduce supply-chain and regression risk.
+# For urgent security fixes, review the release and explicitly pin its exact version
+# in the affected project's mise.toml instead of relaxing this global default.
+minimum_release_age = "7d"
