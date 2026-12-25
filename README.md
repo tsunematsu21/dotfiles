@@ -105,6 +105,23 @@ dotfiles rebuild
 git diff
 ```
 
+### Review undeclared Homebrew packages
+
+Rebuilding does not uninstall undeclared Homebrew packages.
+Review cleanup candidates without removing them:
+
+```sh
+dotfiles brew-check
+```
+
+Exit codes:
+
+- `0`: No cleanup candidates
+- `1`: Cleanup candidates found
+- `2`: Check failed
+
+Uninstall unwanted packages manually.
+
 ### Nix store cleanup
 
 Nix keeps system and profile generations for seven days to preserve a practical
